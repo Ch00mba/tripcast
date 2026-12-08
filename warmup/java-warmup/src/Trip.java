@@ -7,11 +7,7 @@ public record Trip(String city, LocalDate start, LocalDate end) {
     }
 
     public boolean isWeekendTrip(){
-        if (lengthInDays() <= 3) { // can be simplified but left whole for knowledge purposes
-            return true;
-        } else {
-            return false;
-        }
+        return lengthInDays() <= 3;
 
     }
 
